@@ -124,12 +124,6 @@ Multi-tenant SaaS for restaurant/commerce ordering. Tenant storefronts, catalog 
 └────────────────────────────────────────────────────────────────────────────┘
 ```
 
-### Exploitarium
-
-Consolidated archive of 23+ public proof-of-concept vulnerability research and writeups targeting real-world software: FFmpeg, libssh2, c-ares, RustDesk, Docker, Nmap, PHP, VLC, Ghidra, 7-Zip, AnyDesk, OpenVPN, ImageMagick, Gitea, Firefox extensions, and more.
-
-PoCs written in C, Rust, Python, JavaScript, and shell. Custom fuzzing harnesses with AI-assisted generation.
-
 ### Other Projects
 
 ```
@@ -171,7 +165,6 @@ $ cat /proc/stack
 │  Python        ██████████████░░░░░░  AI, automation, agents                │
 │  Go            ████████░░░░░░░░░░░░  TUI, tooling                          │
 │  C++           ██████░░░░░░░░░░░░░░  systems, algorithms                   │
-│  Rust          ████░░░░░░░░░░░░░░░░  security PoCs                         │
 │  SQL           ████████████░░░░░░░░  PostgreSQL, Drizzle, Sequelize        │
 │  Bash          ██████░░░░░░░░░░░░░░  scripting, automation                 │
 │                                                                            │
