@@ -20,7 +20,7 @@ $ whoami
 
 I am a Full Stack Software Engineer specializing in applied AI and cybersecurity, based in Tandil, Argentina. I build product-grade systems end to end — from mobile and web frontends through backend APIs and infrastructure — with a gravitational pull toward AI integration, security research, and systems-level thinking.
 
-I am currently finishing my Systems Engineering degree at UNICEN while working in Identity & Access Management at Accenture. Outside of that, I ship open-source tools, hunt vulnerabilities for fun, and study for my CCNA.
+I am currently finishing my Systems Engineering degree at UNICEN. Outside of that, I ship open-source tools, hunt vulnerabilities for fun, and study for my CCNA.
 
 ```
 ┌─ current ──────────────────────────────────────────────────────────────────┐
