@@ -9,7 +9,7 @@
 │   ╚══════╝ ╚═════╝ ╚═╝  ╚═╝╚═╝  ╚═╝                                          │
 │                                                                              │
 │   Luka Benjamin Malegni                                                      │
-│   Full Stack Engineer · Applied AI · Security Research · Systems             │
+│   AI Product Engineer · Full-stack development · Conversational AI           │
 │                                                                              │
 └──────────────────────────────────────────────────────────────────────────────┘
 ```
@@ -18,24 +18,14 @@
 $ whoami
 ```
 
-I am a Full Stack Software Engineer specializing in applied AI and cybersecurity, based in Tandil, Argentina. I build product-grade systems end to end — from mobile and web frontends through backend APIs and infrastructure — with a gravitational pull toward AI integration, security research, and systems-level thinking.
+I’m Luka, an **AI Product Engineer** based in Tandil, Argentina. I build web and mobile apps, from the first prototype to the APIs and infrastructure that keep them running.
 
-I am currently finishing my Systems Engineering degree at UNICEN. Outside of that, I ship open-source tools, hunt vulnerabilities for fun, and study for my CCNA.
+I’ve built voice and chat agents that let people pause a conversation and pick it up later. On **Komanda**, I connected online ordering and payments to printers in restaurant kitchens. My background in identity and access management includes automating access checks and helping teams migrate permissions across 450 applications.
+
+I study Systems Engineering at UNICEN. You can explore my [projects and experience](https://malegni.com/dashboard) on a Windows XP desktop I built for my portfolio.
 
 ```
-┌─ current ──────────────────────────────────────────────────────────────────┐
-│                                                                            │
-│                                                                            │
-│  ROLE      Founding Developer @ Aplicar               2024 – present       │
-│            ├─ Backend API: job scraping, LLM-powered cover letters,        │
-│            │   ATS autofill via headless browser automation (Patchright)   │
-│            ├─ Mobile app: React Native + Expo, swipe-to-apply UX,          │
-│            │   onboarding flows, CV management                             │
-│            ├─ TUI client: Go terminal interface (Bubbletea + Lipgloss)     │
-│            ├─ Landing pages, waitlist funnels, architecture diagrams       │
-│            ├─ Auth: Supabase (email, Google OAuth, LinkedIn OIDC)          │
-│            ├─ Observability: Sentry + OpenTelemetry + Grafana + Mixpanel   │
-│            └─ AI skill tooling for contributor onboarding (Claude Code)    │
+┌─ background ───────────────────────────────────────────────────────────────┐
 │                                                                            │
 │  STUDY     BSc Systems Engineering @ UNICEN           Mar 2023 – present   │
 │            ├─ Intermediate title (AUDeS) target: Dec 2027                  │
